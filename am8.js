@@ -936,7 +936,7 @@ async function outfitImageBlob() {
   ctx.fillStyle = '#FF5800'; ctx.font = '900 48px Alexandria, sans-serif';
   ctx.fillText(fmt(total) + ' ج.م', W - 48, boxH + 138 + lines.length * 42 + 58);
   ctx.fillStyle = '#a39b90'; ctx.font = '500 27px "IBM Plex Sans Arabic", sans-serif';
-  ctx.textAlign = 'left'; ctx.fillText('owlvvl.github.io/am8', 48, H - 26);
+  ctx.textAlign = 'left'; ctx.fillText('owlvvl.github.io/am8-demo', 48, H - 26);
   return new Promise(res => cv.toBlob(res, 'image/jpeg', 0.88));
 }
 $('#shareFit').onclick = async () => {
