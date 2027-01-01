@@ -1,0 +1,62 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AM8 — البس تقيل</title>
+<meta name="description" content="AM8 — جواكت وهوديز وشروالات وبناطيل رجالي. اسحب ريل الشماعات، القطعة تلف في إيدك، وسعرها ومقاساتها تطلع في مكانها.">
+<meta name="theme-color" content="#0c0b0a">
+<link rel="preload" as="image" fetchpriority="high" href="https://owlvvl.github.io/am8-demo/assets/media-generation-luxury-menswear-advertising-ph-0-23dee28b-e81a-4664-be25-357671f9ed16.webp"><link rel="canonical" href="https://owlvvl.github.io/am8-demo/">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="AM8">
+<meta property="og:title" content="AM8 — البس تقيل">
+<meta property="og:description" content="جواكت وهوديز ووايد ليج. ركّب طقمك على لوحة الستايلينج — ديمو تفاعلي من OWLVVL.">
+<meta property="og:url" content="https://owlvvl.github.io/am8-demo/">
+<!-- og:image مستضاف على GitHub عمداً -->
+<meta property="og:image" content="https://owlvvl.github.io/am8-demo/og-image.jpg">
+<meta property="og:image:secure_url" content="https://owlvvl.github.io/am8-demo/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AM8 — ملابس رجالي">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AM8 — البس تقيل">
+<meta name="twitter:description" content="جواكت وهوديز ووايد ليج. ركّب طقمك على لوحة الستايلينج — ديمو تفاعلي من OWLVVL.">
+<meta name="twitter:image" content="https://owlvvl.github.io/am8-demo/og-image.jpg">
+<meta name="twitter:image:alt" content="AM8 — ملابس رجالي"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="image" href="assets/products/p20.webp" fetchpriority="high"><link rel="preload" as="image" href="assets/products/p22.webp" fetchpriority="high"><link rel="preload" as="script" href="am8.js?v=frozen20270101"><style>#am8-root{display:block;min-height:100svh;background:#0c0b0a}</style></head><body style="margin:0;background:#0c0b0a">
+<div id="am8-root"></div>
+<script>
+(function(){
+  var BASE=new URL("./",location.href).href; /* نسبي: يشتغل على أي دومين/مسار */
+  var V="?v=frozen20270101";
+  var f=document.createElement('link');f.rel='stylesheet';f.dataset.am8Fonts='1';
+  f.href='https://fonts.googleapis.com/css2?family=Alexandria:wght@700;900&family=Archivo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Kufam:wght@700&display=swap';
+  document.head.appendChild(f);
+  var host=document.getElementById('am8-root');
+  var root=host.attachShadow({mode:'open'});
+  window.__am8Root=root;
+  root.innerHTML='<div style="padding:48px 16px;text-align:center;font-family:sans-serif;background:#0c0b0a;color:#f6f2ea;direction:rtl">جاري تحميل AM8…</div>';
+  function fallback(){
+    root.innerHTML='<div style="padding:56px 20px;text-align:center;font-family:sans-serif;background:#0c0b0a;color:#f6f2ea">'
+      +'<div style="font-size:22px;font-weight:800;margin-bottom:8px">AM8 — البس تقيل</div>'
+      +'<p style="color:#a39b90;margin:0 0 20px">حصلت مشكلة في تحميل التصميم. جرّب تحدّث الصفحة.</p>'
+      +'<span style="display:inline-block;background:rgba(255,88,0,.12);border:1px solid rgba(255,88,0,.45);color:#FF5800;font-weight:800;border-radius:99px;padding:9px 18px;margin-bottom:14px">نسخة تجريبية — مفيش طلب ولا دفع</span> '
+      +'<button onclick="location.reload()" style="background:none;border:1px solid #2e2a26;color:#f6f2ea;font-weight:700;border-radius:99px;padding:12px 24px;cursor:pointer">حدّث الصفحة</button></div>';
+  }
+  function load(tries){
+    Promise.all([
+      fetch(BASE+'am8.css'+V).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}),
+      fetch(BASE+'am8.html'+V).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();})
+    ]).then(function(parts){
+      /* مسارات الصور في am8.html نسبية، تتحل على BASE */
+      var html=parts[1].split('src="assets/').join('src="'+BASE+'assets/');
+      root.innerHTML='<style>'+parts[0]+'</style>'+html;
+      var sc=document.createElement('script');sc.src=BASE+'am8.js'+V;
+      sc.onerror=function(){ if(tries>0) load(tries-1); else fallback(); };
+      document.body.appendChild(sc);
+    }).catch(function(){ if(tries>0) setTimeout(function(){load(tries-1);},800); else fallback(); });
+  }
+  load(1);
+})();
+</script>
+</body></html>

@@ -1,0 +1,177 @@
+<div class="grain" aria-hidden="true"></div>
+<header>
+  <a class="brand" href="#top" aria-label="AM8">
+    <span class="logoplate"><img src="assets/logo.png" alt="AM8" width="65" height="27"></span>
+    <span class="brandtxt">ملابس رجالي<br>شتاء 2027</span>
+  </a>
+  <nav>
+    <a href="#rail">الريل</a>
+    <a href="#cats">الأقسام</a>
+    <a href="#info">الشحن والاسترجاع</a>
+  </nav>
+  <span class="demobadge" title="نسخة تجريبية للعرض">ديمو · للعرض</span>
+  <button class="cartbtn" id="cartBtn" aria-label="السلة">السلة · <b id="cartN">0</b></button>
+</header>
+
+<main id="top">
+  <div class="drop">
+  <div>
+    <h1><span>البس</span><span>تقيل.</span></h1>
+    <p>دروب شتاء 2027 من AM8. جواكت وهوديز ووايد ليج، والتوصيل من يوم لـ3 أيام بمندوب المتجر.</p>
+    <a class="go" href="#rail">قلّب في الريل</a><a class="go ghostbtn" href="#fit">ركّب طقمك</a>
+  </div>
+  <div class="pile" id="pile">
+    <figure style="--r:7deg;--d:18px;top:0;right:4%"><img src="assets/products/p22.webp" alt="جاكت جلد مستورد" width="720" height="864" fetchpriority="high" decoding="async"></figure>
+    <figure style="--r:-9deg;--d:34px;top:14%;left:2%"><img src="assets/products/p20.webp" alt="هودي" width="720" height="864" fetchpriority="high" decoding="async"></figure>
+    <figure style="--r:3deg;--d:52px;bottom:0;right:22%"><img src="assets/products/p08.webp" alt="بنطلون وايد ليج" width="720" height="864" fetchpriority="low" decoding="async"></figure>
+  </div>
+</div>
+<div class="tapes" aria-hidden="true"><div class="tape"><span></span></div><div class="tape"><span></span></div></div>
+
+<div class="stage" id="rail">
+    <div class="panel">
+      <div class="ghost" aria-hidden="true">AM8</div>
+      <div class="railhead">
+        <h2>ريل الشماعات</h2>
+        <span class="count"><b id="cNow">01</b> / <span id="cAll">26</span></span>
+        <div class="railnav">
+          <button id="nextBtn" aria-label="القطعة التالية" title="القطعة التالية">‹</button>
+          <button id="prevBtn" aria-label="القطعة السابقة" title="القطعة السابقة">›</button>
+        </div>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="الأقسام"></div>
+      <div class="railview" id="railview" tabindex="0" role="group" aria-label="ريل الشماعات — اسحب أفقيًا">
+        <div class="railbar" aria-hidden="true"></div>
+        <div class="strip" id="strip"></div>
+      </div>
+      <div class="dbar" id="dbar">
+        <div class="dmain">
+          <div class="dcat" id="dCat">جواكت</div>
+          <div class="dname" id="dName">جاكت جلد</div>
+          <div class="dmeta"><span class="chips" id="dSizes"></span><button type="button" class="sizebtn" data-sizefinder="rail">اعرف مقاسك</button><span class="dcol" id="dCol"></span><button type="button" class="gallerybtn" id="dGallery">صور القطعة</button></div>
+        </div>
+        <div class="dside">
+          <div class="dprice"><span id="dPrice">1,500</span><small>ج.م</small></div>
+          <button class="add" id="dAdd">ضيف للسلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="fit">
+    <div class="shead"><h2>ركّب طقمك</h2><p>ركّب طقمك على لوحة الستايلينج: دوسة تضيف القطعة لخانتها، ودوسة تانية تشيلها</p></div>
+    <div class="tryon">
+      <div class="styleboard" id="styleBoard" role="group" aria-label="لوحة ستايلينج الطقم"></div>
+      <div class="tryctl">
+        <div class="readyoutfits" id="readyOutfits" aria-label="أطقم جاهزة"></div>
+        <button type="button" class="sizebtn" data-sizefinder="fit" style="margin-bottom:14px">اعرف مقاسك</button>
+        <div class="trytabs" id="tryTabs" role="tablist" aria-label="أنواع القطع"></div>
+        <div class="trypieces" id="tryPieces"></div>
+        <div class="fitsummary" id="fitSummary" aria-label="ملخص الطقم">
+          <div class="fshead"><div><h3>طقمك</h3><p id="fitCount"></p></div><span class="fsbadge">جاهز للطلب</span></div>
+          <div class="wornlist" id="wornList"></div>
+          <div class="fstotal"><span>الإجمالي</span><strong id="fitSum"></strong></div>
+          <button type="button" class="go fsadd" id="fitAdd">ضيف الطقم للسلة</button>
+          <div class="fsactions">
+            <button type="button" id="shuffle"><i aria-hidden="true">↻</i>لخبطلي</button>
+            <button type="button" id="shareFit"><i aria-hidden="true">⤴</i>شارك طقمك</button>
+            <button type="button" id="stripAll"><i aria-hidden="true">×</i>اقلع الكل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cats" class="rev">
+    <div class="shead"><h2>الأقسام</h2><p>دوس على قسم، الريل يتفلتر عليه</p></div>
+    <div class="cats" id="catGrid"></div>
+  </section>
+
+  <section id="info" class="rev">
+    <div class="shead"><h2>قبل ما تطلب</h2><p>بيانات المتجر زي ما هي</p></div>
+    <div class="trust">
+      <div><b>الشحن والتوصيل</b><p>بمندوب المتجر من يوم لـ3 أيام، أو شركة شحن من 3 لـ7 أيام للاتجاهات الرئيسية.</p><span class="shipnote">ده ديمو — مفيش شحن ولا طلب فعلي.</span></div>
+      <div><b>الاستبدال والاسترجاع</b><p>القطعة تكون بحالتها الأصلية وبالتغليف الأصلي. الموافقة على الطلب خلال 3 أيام عمل، والمندوب يوصل خلال 3 لـ5 أيام عمل بعد الموافقة.</p></div>
+      <div><b>لو وصلك منتج مختلف</b><p>لو المنتج مختلف تماماً عن وصفه في صفحة المنتج، المبلغ يرجع كامل حسب سياسة المتجر. ابعت صورة المنتج والمدينة والعنوان ورقم الطلب.</p></div>
+      <div><b>طريق واحد للطلب</b><p>اختار قطعك ومقاساتك هنا وشوف الطقم كامل على لوحة الستايلينج. ده ديمو — مفيش طلب ولا دفع فعلي.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fin">
+    <div class="flogo"><img src="assets/logo.png" alt="AM8" width="111" height="46"></div>
+    <p>نسخة تجريبية للعرض — مفيش طلب ولا دفع</p>
+  </div>
+<nav class="footlinks" aria-label="روابط سريعة"><a href="#rail">الريل</a><a href="#fit">ركّب طقمك</a><a href="#cats">الأقسام</a><a href="#info">قبل ما تطلب</a><a href="#info" data-demo>ديمو للعرض</a></nav><p class="footnote">AM8 — شتاء 2027 · نسخة تجريبية للعرض</p></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="cartpanel" id="cartPanel" aria-label="السلة">
+  <h3>السلة <button id="cartClose" aria-label="اقفل">×</button></h3>
+  <div class="citems" id="cartItems"><div class="cempty">السلة فاضية · دوس على أي قطعة في الريل</div></div>
+  <div class="cfoot">
+    <div class="ctotal">الإجمالي <span><b id="cartTotal">0</b> ج.م</span></div>
+    <button type="button" class="orderbtn" id="orderBtn">اطلب</button>
+    <button type="button" class="copyorder" id="copyOrder">انسخ الطلب</button>
+    <p class="storelink">ده ديمو — مفيش طلب ولا دفع فعلي</p>
+  </div>
+</aside>
+<nav class="mbar" id="mbar" aria-label="تنقل سريع">
+  <a href="#rail" data-mnav="rail"><span class="mic" aria-hidden="true">▦</span>الريل</a>
+  <a href="#fit" data-mnav="fit"><span class="mic" aria-hidden="true">◉</span>ركّب طقمك</a>
+  <a href="#cats" data-mnav="cats"><span class="mic" aria-hidden="true">☰</span>الأقسام</a>
+  <button type="button" id="mbarCart"><span class="mic" aria-hidden="true">🛒</span>السلة<span class="mbadge" id="mbarN">0</span></button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sizemodal" id="sizeModal" role="dialog" aria-modal="true" aria-labelledby="sizeTitle">
+  <div class="sizebox">
+    <button type="button" class="sizex" id="sizeClose" aria-label="اقفل">×</button>
+    <h3 id="sizeTitle">اعرف مقاسك</h3>
+    <p>قولنا طولك ووزنك، ونرشّحلك المقاس الأقرب.</p>
+    <label for="szHeight">الطول (سم)</label>
+    <input type="number" id="szHeight" min="150" max="205" inputmode="numeric" placeholder="170">
+    <div class="fielderr" id="errHeight"></div>
+    <label for="szWeight">الوزن (كجم)</label>
+    <input type="number" id="szWeight" min="45" max="120" inputmode="numeric" placeholder="70">
+    <div class="fielderr" id="errWeight"></div>
+    <label>بتحبه إزاي؟</label>
+    <div class="fitpref" id="fitPref">
+      <button type="button" data-pref="fit" class="on" aria-pressed="true">مظبوط</button>
+      <button type="button" data-pref="loose" aria-pressed="false">واسع</button>
+    </div>
+    <label for="szWaist">مقاس وسطك في البنطلون (اختياري)</label>
+    <input type="number" id="szWaist" min="20" max="60" inputmode="numeric" placeholder="32">
+    <div class="fielderr" id="errWaist"></div>
+    <button type="button" class="sizego" id="sizeGo">رشّحلي</button>
+    <div class="sizeresult" id="sizeResult" role="status" aria-live="polite"></div>
+    <div class="sizetable">
+      <h4>جدول مقاسات تقريبي بالسنتيمتر</h4>
+      <p>ده ترشيح عام يساعدك تختار، مش مقاسات تصنيع مؤكدة من المحل. لو بين مقاسين أو القطعة مش مكتوب مقاسها، راجع صفحة المنتج قبل ما تختار.</p>
+      <div class="sizetablewrap"><table aria-label="جدول مقاسات تقريبي بالسنتيمتر">
+        <thead><tr><th>المقاس</th><th>الصدر سم</th><th>الوسط سم</th><th>الوزن التقريبي</th></tr></thead>
+        <tbody>
+          <tr><td>S</td><td>86–91</td><td>71–76</td><td>45–62 كجم</td></tr>
+          <tr><td>M</td><td>92–97</td><td>77–82</td><td>63–72 كجم</td></tr>
+          <tr><td>L</td><td>98–103</td><td>83–88</td><td>73–82 كجم</td></tr>
+          <tr><td>XL</td><td>104–110</td><td>89–95</td><td>83–92 كجم</td></tr>
+          <tr><td>2XL</td><td>111–118</td><td>96–103</td><td>93–105 كجم</td></tr>
+          <tr><td>3XL</td><td>119–126</td><td>104–112</td><td>106–120 كجم</td></tr>
+        </tbody></table></div>
+      <p style="margin-top:10px">الكوتشي: 41 ≈ 25.7 سم · 42 ≈ 26.4 · 43 ≈ 27.1 · 44 ≈ 27.8 · 45 ≈ 28.5 · 46 ≈ 29.2 سم لطول القدم تقريباً.</p>
+    </div>
+    <button type="button" class="sizeclear" id="sizeClear">امسح بياناتي</button>
+  </div>
+</div>
+<div class="gallerymodal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
+  <div class="gallerybox">
+    <div class="galleryhead"><div><h3 id="galleryTitle">صور القطعة</h3><small id="gallerySub"></small></div><button type="button" class="galleryx" id="galleryClose" aria-label="اقفل الصور">×</button></div>
+    <div class="gallerystage">
+      <img id="galleryImg" src="assets/products/p15.webp" alt="" loading="lazy" decoding="async">
+      <button type="button" class="galleryarrow prev" id="galleryPrev" aria-label="الصورة السابقة">›</button>
+      <button type="button" class="galleryarrow next" id="galleryNext" aria-label="الصورة التالية">‹</button>
+      <span class="gallerycount" id="galleryCount"></span>
+    </div>
+    <div class="gallerythumbs" id="galleryThumbs" aria-label="صور المنتج"></div>
+  </div>
+</div>
+<div class="am8-powered">Powered by <a href="https://owlvvl.github.io/" target="_blank" rel="noopener">OWLVVL</a></div>
